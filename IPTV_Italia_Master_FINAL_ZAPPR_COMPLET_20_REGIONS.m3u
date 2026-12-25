@@ -1772,12 +1772,6 @@ https://stream.nuvola.tv:8181/memfs/4aaa6328-1879-4ebf-b18a-498146d0c61c.m3u8
 #EXTINF:-1 group-title="TNT ZAPPR - CAMPANIA",TeleIschia (LCN 81)
 https://57068da1deb21.streamlock.net/livetv/livetv/playlist.m3u8
 
-#EXTINF:-1 group-title="TNT ZAPPR - CAMPANIA",Canale 58 (LCN 85)
-zappr://wim/5cb5e611-9473-4b0c-98c9-f23b4a1d6ebf
-
-#EXTINF:-1 group-title="TNT ZAPPR - CAMPANIA",TV Oggi (LCN 88)
-zappr://wim/cfb54b0e-b5fb-4ed5-9ae0-bec1dc02e596
-
 #EXTINF:-1 group-title="TNT ZAPPR - CAMPANIA",TeleStabia (LCN 89)
 https://stream3.aswifi.it/giglitv/live/index.m3u8
 
@@ -1789,9 +1783,6 @@ https://videonola.aswifi.it/videonola/live/index.m3u8
 
 #EXTINF:-1 group-title="TNT ZAPPR - CAMPANIA",Mi Vida TV (HBBTV 3)
 https://webtv.topwebhost.gr:3205/stream/play.m3u8
-
-#EXTINF:-1 group-title="TNT ZAPPR - CAMPANIA",Canale 95 (LCN 95)
-zappr://wim/93bfc6f4-558c-44af-8415-81bbec6284ca
 
 #EXTINF:-1 group-title="TNT ZAPPR - CAMPANIA",TV7 (LCN 96)
 https://msh0320.stream.seeweb.it/live/tv7.sdp/playlist.m3u8
@@ -1846,9 +1837,6 @@ https://str48.fluid.stream/RadioCentraleTV/livestream/playlist.m3u8
 
 #EXTINF:-1 group-title="TNT ZAPPR - EMILIA-ROMAGNA",Telereporter (HBBTV 4)
 https://64b16f23efbee.streamlock.net/telereporter/telereporter/playlist.m3u8
-
-#EXTINF:-1 group-title="TNT ZAPPR - EMILIA-ROMAGNA",San Marino RTV Sport (LCN 93)
-zappr://acdsolutions/1
 
 #EXTINF:-1 group-title="TNT ZAPPR - EMILIA-ROMAGNA",Italia 8 Prestige (LCN 94)
 https://64b16f23efbee.streamlock.net/italia8prestige/italia8prestige/playlist.m3u8
@@ -2176,12 +2164,6 @@ https://5a1178b42cc03.streamlock.net/sportoutdoorstream/sportoutdoorstream/playl
 
 #EXTINF:-1 group-title="TNT ZAPPR - TOSCANA",Sport TVL (HBBTV 1)
 https://59nyq4a2lwap-hls-live.mariatvcdn.it/tvlsport/79d485442e700b9ae37c4344c130998d.sdp/playlist.m3u8
-
-#EXTINF:-1 group-title="TNT ZAPPR - TOSCANA",Meteotrentino (HBBTV 3)
-zappr://rubidia/trentinotv/selector/37/67
-
-#EXTINF:-1 group-title="TNT ZAPPR - TOSCANA",Viaggiare in Trentino (HBBTV 4)
-zappr://rubidia/trentinotv/selector/37/68
 
 #EXTINF:-1 group-title="TNT ZAPPR - TOSCANA",Radio System (HBBTV 5)
 https://srvx1.selftv.video/systemtv/smil:live/playlist.m3u8
